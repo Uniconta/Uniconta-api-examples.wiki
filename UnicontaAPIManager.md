@@ -13,3 +13,6 @@ The `Login` method takes a username and password, and returns the ErrorCodes of 
 
 A good habit is to call the `Logout` method on `onClose` events of forms. Otherwise you leave your connection dangling for multiple days. Try to minimize connections to the API. 
 
+### CRUD API
+After initializing the `UnicontaAPIManager`, you can always call the `GetCrudAPI` method to get a CRUD API, simple as that.
+
