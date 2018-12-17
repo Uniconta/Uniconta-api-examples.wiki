@@ -3,7 +3,7 @@ When querying using the CrudAPI it is possible to to filtering of results as wel
 ### Simple filtering
 Simple filtering in the Uniconta API can be done by using the `PropValuePair.GenerateWhereElement` method, providing the field and a value as well as how they should be compared.
 
-"AND" statements can be created by adding multiple `PropValuePairs` to the filters.
+"OR" statements can be created by adding multiple `PropValuePairs` to the filters.
 ``` C#
 var filters = new List<PropValuePair>();
 filters.Add(PropValuePair.GenereteWhereElement("Account", "1003", compareOperator.Equal));
