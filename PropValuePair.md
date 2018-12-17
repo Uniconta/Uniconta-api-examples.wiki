@@ -6,16 +6,7 @@ Simple filtering in the Uniconta API can be done by using the `PropValuePair.Gen
 "OR" statements can be created by adding multiple `PropValuePairs` to the filters.
 ``` C#
 var filters = new List<PropValuePair>();
-filters.Add(PropValuePair.GenereteWhereElement("Account", "1003", compareOperator.Equal));
-
-var result = await crudAPI.Query<DebtorClient>(filters);
-```
-
-### "OR" statements and NULL checks
-Regular SQL can be used by utilizing the `PropValuePair.GenerateWhere` method for creating more advanced queries such as "OR" and NULL checks
-``` C#
-var filters = new List<PropValuePair>();
-filters.Add(PropValuePair.GenereteWhere("Address1 = NULL OR Account = \"1003\""));
+filters.Add(PropValuePair.GenereteWhereElement(nameof(DebtorClient.Account), "1003", compareOperator.Equal));
 
 var result = await crudAPI.Query<DebtorClient>(filters);
 ```
